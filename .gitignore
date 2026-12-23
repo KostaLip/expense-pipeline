@@ -1,0 +1,6 @@
+.env
+api_key.txt
+__pycache__/
+*.pyc
+
+output/ui_*

@@ -1,0 +1,1170 @@
+{
+  "1": {
+    "vendor": "Hmelj Pub",
+    "document_number": "25831/2026",
+    "document_date": "2026-12-04",
+    "document_time": "15:10",
+    "currency": "EUR",
+    "total_amount": 22.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Draft beer 0.5 l",
+        "amount": 12.0,
+        "category": "meal",
+        "is_alcohol": true,
+        "is_personal": false
+      },
+      {
+        "description": "Plum brandy 0.03 l",
+        "amount": 10.0,
+        "category": "meal",
+        "is_alcohol": true,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": true,
+    "client_name": "Beta Ltd",
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Lunch with client at Hmelj Pub consisting of beer and brandy."
+  },
+  "2": {
+    "vendor": "DevTools GmbH",
+    "document_number": "77814/2026",
+    "document_date": "2026-12-12",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 480.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Annual license, 1 user",
+        "amount": 480.0,
+        "category": "software",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Annual software license for a development tool."
+  },
+  "3": {
+    "vendor": "Hotel Centar Lux",
+    "document_number": "66956/2026",
+    "document_date": "2026-12-07",
+    "document_time": "10:30",
+    "currency": "EUR",
+    "total_amount": 110.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Single room, 1 night (06.12-07.12)",
+        "amount": 110.0,
+        "category": "accommodation",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 1,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Nikola stayed 1 night at Hotel Centar Lux in Belgrade for a conference."
+  },
+  "4": {
+    "vendor": "Terasa Restaurant",
+    "document_number": "6904/2026",
+    "document_date": "2026-12-08",
+    "document_time": "13:20",
+    "currency": "EUR",
+    "total_amount": 60.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Grilled sea bass",
+        "amount": 40.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Seasonal salad",
+        "amount": 10.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Water 0.75 l",
+        "amount": 10.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": true,
+    "client_name": "Omega Ltd",
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Lunch with client Omega Ltd at Terasa Restaurant."
+  },
+  "5": {
+    "vendor": "Sunce Hotel",
+    "document_number": "14246/2026",
+    "document_date": "2026-12-11",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 150.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Conference room rental, 4 hours",
+        "amount": 150.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Rented a conference room at Sunce Hotel for a client presentation."
+  },
+  "6": {
+    "vendor": "Mala Kuhinja Bistro",
+    "document_number": "2564/2026",
+    "document_date": "2026-12-14",
+    "document_time": "13:05",
+    "currency": "EUR",
+    "total_amount": 25.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Vegetable pasta",
+        "amount": 14.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Greek salad",
+        "amount": 7.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Lemonade",
+        "amount": 4.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Jelena bought lunch consisting of vegetable pasta, Greek salad, and lemonade during the workday."
+  },
+  "7": {
+    "vendor": "Travel Tech d.o.o.",
+    "document_number": "39597/2026",
+    "document_date": "2026-12-03",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 80.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "License: project management software, 1 user, 12 months",
+        "amount": 80.0,
+        "category": "software",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Project management software license bought from Travel Tech d.o.o."
+  },
+  "8": {
+    "vendor": "Kod Lale Restaurant",
+    "document_number": "33311/2026",
+    "document_date": "2026-12-01",
+    "document_time": "12:40",
+    "currency": "EUR",
+    "total_amount": 18.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Chicken soup",
+        "amount": 3.25,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Burger patty with side dish",
+        "amount": 10.69,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Apple juice 0.25 l",
+        "amount": 4.06,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Lunch purchased at Kod Lale Restaurant during the workday."
+  },
+  "9": {
+    "vendor": "Dunavska Terasa Restaurant",
+    "document_number": "58928/2026",
+    "document_date": "2026-12-02",
+    "document_time": "14:10",
+    "currency": "EUR",
+    "total_amount": 95.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Beef steak",
+        "amount": 66.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Chocolate souffle",
+        "amount": 21.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Water 0.75 l",
+        "amount": 8.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": true,
+    "client_name": "Delta Ltd",
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Lunch with client Delta Ltd consisting of beef steak, chocolate souffle, and water at Dunavska Terasa Restaurant."
+  },
+  "10": {
+    "vendor": "Gaming World d.o.o.",
+    "document_number": "98778/2026",
+    "document_date": "2026-12-14",
+    "document_time": "18:45",
+    "currency": "EUR",
+    "total_amount": 90.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Wireless game controller",
+        "amount": 60.0,
+        "category": "equipment",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Video game, sports simulation",
+        "amount": 30.0,
+        "category": "other",
+        "is_alcohol": false,
+        "is_personal": true
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": false,
+    "claim_matches_document": false,
+    "summary": "Ana bought a wireless game controller and a video game under the claim description of headset for online meetings."
+  },
+  "11": {
+    "vendor": "Plus Agency",
+    "document_number": "51787/2026",
+    "document_date": "2026-12-10",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 60.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Services as agreed",
+        "amount": 60.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": false,
+    "claim_matches_document": false,
+    "summary": "Milica bought services as agreed from Plus Agency."
+  },
+  "12": {
+    "vendor": "Office Market d.o.o.",
+    "document_number": "71575/2026",
+    "document_date": "2026-12-10",
+    "document_time": "17:30",
+    "currency": "EUR",
+    "total_amount": 200.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Mechanical keyboard",
+        "amount": 140.0,
+        "category": "equipment",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Wireless mouse",
+        "amount": 60.0,
+        "category": "equipment",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Keyboard and mouse purchased for office work."
+  },
+  "13": {
+    "vendor": "AutoLinija Sever d.o.o.",
+    "document_number": "79254/2026",
+    "document_date": "2026-12-12",
+    "document_time": "05:30",
+    "currency": "EUR",
+    "total_amount": 10.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Ticket Novi Sad - Belgrade Airport, one way",
+        "amount": 10.0,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "public",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Bus ticket from Novi Sad to Belgrade Airport for a business trip."
+  },
+  "14": {
+    "vendor": "DesignKit Studio OÜ",
+    "document_number": "95558/2026",
+    "document_date": "2026-12-11",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 49.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Icon pack license, single seat",
+        "amount": 49.0,
+        "category": "software",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Purchased a single-seat icon pack license for UI design."
+  },
+  "15": {
+    "vendor": "TechShop d.o.o.",
+    "document_number": "39718/2026",
+    "document_date": "2026-12-15",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": -20.0,
+    "is_credit_note": true,
+    "line_items": [
+      {
+        "description": "Refund: wireless mouse (returned)",
+        "amount": -20.0,
+        "category": "equipment",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Refund for a returned wireless mouse."
+  },
+  "16": {
+    "vendor": "Hotel Alpenblick",
+    "document_number": "86182/2026",
+    "document_date": "2026-12-11",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 115.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Single room, 1 night (10.12-11.12)",
+        "amount": 115.0,
+        "category": "accommodation",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 1,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "One night accommodation in Vienna for a trade fair."
+  },
+  "17": {
+    "vendor": "Hotel Centar Lux",
+    "document_number": "74145/2026",
+    "document_date": "2026-12-04",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 140.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Single room, 1 night (03.12-04.12)",
+        "amount": 110.0,
+        "category": "accommodation",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Dinner, hotel restaurant",
+        "amount": 20.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Parking",
+        "amount": 10.0,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 1,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Hotel stay with dinner and parking for a business trip to Belgrade."
+  },
+  "18": {
+    "vendor": "TechShop d.o.o.",
+    "document_number": "97046/2026",
+    "document_date": "2026-12-10",
+    "document_time": "15:40",
+    "currency": "EUR",
+    "total_amount": 450.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "14\" laptop, 16 GB RAM, 512 GB SSD",
+        "amount": 450.0,
+        "category": "equipment",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Bought a 14-inch laptop with 16 GB RAM and 512 GB SSD for work."
+  },
+  "19": {
+    "vendor": "The Brew Café",
+    "document_number": "15245/2026",
+    "document_date": "2026-12-08",
+    "document_time": "12:55",
+    "currency": "EUR",
+    "total_amount": 24.8,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Pasta of the day",
+        "amount": 19.8,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Still water",
+        "amount": 5.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": true,
+    "client_name": "Muller GmbH",
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Lunch with a client at The Brew Café consisting of pasta and water."
+  },
+  "20": {
+    "vendor": "Taxi Brzi d.o.o.",
+    "document_number": "62586/2026",
+    "document_date": "2026-12-15",
+    "document_time": "14:20",
+    "currency": "EUR",
+    "total_amount": 14.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Ride: Futoski put 87 - Narodnog fronta 12",
+        "amount": 14.0,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "taxi",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Taxi ride from Futoski put 87 to Narodnog fronta 12 for a business meeting."
+  },
+  "21": {
+    "vendor": "Print Studio Plus",
+    "document_number": "32782/2026",
+    "document_date": "2026-12-09",
+    "document_time": "11:45",
+    "currency": "EUR",
+    "total_amount": 40.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Business card printing, 200 pcs",
+        "amount": 40.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Business card printing for work purposes."
+  },
+  "22": {
+    "vendor": "Canal View Hotel",
+    "document_number": "86910/2026",
+    "document_date": "2026-12-10",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 300.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Room, 1 night (08.12-09.12)",
+        "amount": 150.0,
+        "category": "accommodation",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Room, 1 night (09.12-10.12)",
+        "amount": 150.0,
+        "category": "accommodation",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 2,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Two nights of hotel accommodation purchased for a client meeting in Amsterdam."
+  },
+  "23": {
+    "vendor": "Kod Lale Restaurant",
+    "document_number": "33311/2026",
+    "document_date": "2026-12-01",
+    "document_time": "12:40",
+    "currency": "EUR",
+    "total_amount": 18.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Chicken soup",
+        "amount": 3.25,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Burger patty with side dish",
+        "amount": 10.69,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Apple juice 0.25 l",
+        "amount": 4.06,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Lunch consisting of chicken soup, a burger patty, and apple juice at Kod Lale Restaurant during the workday."
+  },
+  "24": {
+    "vendor": "Airport Express Bus Kft.",
+    "document_number": "84028/2026",
+    "document_date": "2026-12-16",
+    "document_time": "06:40",
+    "currency": "EUR",
+    "total_amount": 9.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Airport - City Centre, single ticket",
+        "amount": 9.0,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "public",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Airport bus ticket from the airport to the city centre in Budapest for business travel."
+  },
+  "25": {
+    "vendor": "Print Studio Plus",
+    "document_number": "32782/2026",
+    "document_date": "2026-12-09",
+    "document_time": "11:45",
+    "currency": "EUR",
+    "total_amount": 40.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Business card printing, 200 pcs",
+        "amount": 40.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Business card printing for professional use."
+  },
+  "26": {
+    "vendor": "EduPoint d.o.o.",
+    "document_number": "52626/2026",
+    "document_date": "2026-12-07",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 150.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Online course: Cloud architecture fundamentals",
+        "amount": 120.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Book: Software architecture",
+        "amount": 30.0,
+        "category": "other",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Online course and a software architecture book purchased for professional development."
+  },
+  "27": {
+    "vendor": "Rec Translation Agency",
+    "document_number": "54791/2026",
+    "document_date": "2026-12-14",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 100.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Contract translation Serbian to English, per page",
+        "amount": 100.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Paid 100.00 EUR for contract translation from Serbian to English."
+  },
+  "28": {
+    "vendor": "Stari Grad Restaurant",
+    "document_number": "21236/2026",
+    "document_date": "2026-12-03",
+    "document_time": "20:15",
+    "currency": "EUR",
+    "total_amount": 40.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Beef steak with vegetables",
+        "amount": 30.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Shopska salad",
+        "amount": 6.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Water 0.75 l",
+        "amount": 4.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Dinner on a business trip bought at Stari Grad Restaurant."
+  },
+  "29": {
+    "vendor": "Mix Store",
+    "document_number": "29461/2026",
+    "document_date": "2026-12-13",
+    "document_time": "19:20",
+    "currency": "EUR",
+    "total_amount": 45.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Item 1",
+        "amount": 30.0,
+        "category": "other",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Item 2",
+        "amount": 15.0,
+        "category": "other",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": false,
+    "claim_matches_document": false,
+    "summary": "Miscellaneous items purchased at Mix Store."
+  },
+  "30": {
+    "vendor": "TechShop d.o.o.",
+    "document_number": "12487/2026",
+    "document_date": "2026-12-16",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 530.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "14\" laptop, 16 GB RAM",
+        "amount": 400.0,
+        "category": "equipment",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Office suite license, 1 year",
+        "amount": 100.0,
+        "category": "software",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Installation and setup",
+        "amount": 30.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Laptop, software license, and setup purchased for a new colleague."
+  },
+  "31": {
+    "vendor": "Coworking Hub Ljubljana d.o.o.",
+    "document_number": "45995/2026",
+    "document_date": "2026-12-15",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 35.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Day pass, 15 Dec 2026",
+        "amount": 35.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Day pass at a coworking space in Ljubljana for a workday."
+  },
+  "32": {
+    "vendor": "AutoLinija Sever d.o.o.",
+    "document_number": "81896/2026",
+    "document_date": "2026-12-02",
+    "document_time": "07:15",
+    "currency": "EUR",
+    "total_amount": 12.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Ticket Novi Sad - Belgrade, one way",
+        "amount": 12.0,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "public",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Bus ticket from Novi Sad to Belgrade purchased for a client meeting."
+  },
+  "33": {
+    "vendor": "Taxi Brzi d.o.o.",
+    "document_number": "27804/2026",
+    "document_date": "2026-12-12",
+    "document_time": "03:10",
+    "currency": "EUR",
+    "total_amount": 12.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Ride: Laze Teleckog - Liman 4",
+        "amount": 12.0,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "taxi",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Taxi ride from Laze Teleckog to Liman 4 for a business meeting."
+  },
+  "34": {
+    "vendor": "TechShop d.o.o.",
+    "document_number": "1552/2026",
+    "document_date": "2026-12-03",
+    "document_time": "16:02",
+    "currency": "EUR",
+    "total_amount": 150.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "24\" Full HD monitor",
+        "amount": 150.0,
+        "category": "equipment",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Sara purchased a 24-inch Full HD monitor for work."
+  },
+  "35": {
+    "vendor": "CloudNote Ltd",
+    "document_number": "96320/2026",
+    "document_date": "2026-12-16",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": -12.0,
+    "is_credit_note": true,
+    "line_items": [
+      {
+        "description": "Refund: CloudNote Pro plan, Dec 2026",
+        "amount": -12.0,
+        "category": "software",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Received a refund for the CloudNote Pro plan for December 2026."
+  },
+  "36": {
+    "vendor": "Voznja Car Dealership Ltd",
+    "document_number": "46225/2026",
+    "document_date": "2026-12-09",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 120.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Workshop room rental, 1 day",
+        "amount": 120.0,
+        "category": "services",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Workshop room rental for a team workshop."
+  },
+  "37": {
+    "vendor": "RailConnect GmbH",
+    "document_number": "5935/2026",
+    "document_date": "2026-12-09",
+    "document_time": "09:12",
+    "currency": "EUR",
+    "total_amount": 59.9,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Train ticket Berlin Hbf - Hamburg Hbf, 2nd class",
+        "amount": 59.9,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "public",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Train ticket from Berlin to Hamburg for a client visit."
+  },
+  "38": {
+    "vendor": "CloudNote Ltd",
+    "document_number": "40597/2026",
+    "document_date": "2026-12-04",
+    "document_time": null,
+    "currency": "EUR",
+    "total_amount": 12.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "CloudNote Pro plan, monthly (Dec 2026)",
+        "amount": 12.0,
+        "category": "software",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Monthly software subscription for a note-taking tool."
+  },
+  "39": {
+    "vendor": "GSP Linija d.o.o.",
+    "document_number": "47468/2026",
+    "document_date": "2026-12-01",
+    "document_time": "08:05",
+    "currency": "EUR",
+    "total_amount": 30.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Monthly pass, December 2026",
+        "amount": 30.0,
+        "category": "transport",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "public",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Teodora purchased a monthly city transport pass for December 2026."
+  },
+  "40": {
+    "vendor": "Zlatni Klas Bakery",
+    "document_number": "54599/2026",
+    "document_date": "2026-12-11",
+    "document_time": "07:50",
+    "currency": "EUR",
+    "total_amount": 6.0,
+    "is_credit_note": false,
+    "line_items": [
+      {
+        "description": "Cheese pastry",
+        "amount": 3.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      },
+      {
+        "description": "Yogurt 0.5 l",
+        "amount": 3.0,
+        "category": "meal",
+        "is_alcohol": false,
+        "is_personal": false
+      }
+    ],
+    "nights": 0,
+    "transport_type": "none",
+    "is_client_meal": false,
+    "client_name": null,
+    "purpose_is_clear": true,
+    "claim_matches_document": true,
+    "summary": "Bought breakfast items at Zlatni Klas Bakery during a business trip."
+  }
+}

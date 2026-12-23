@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense check</title>
+<style>
+  :root { --ink: #14262b; --muted: #55686e; --line: #d5dfe0; --accent: #0b6b63; --accent-dark: #084f49; --soft: #e8f3f1; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #f1f5f5; }
+  header { padding: 36px 16px 84px; background: var(--accent-dark); color: #fff; }
+  header > div, main { max-width: 1040px; margin: 0 auto; }
+  header p { color: #cfe5e2; }
+  main { padding: 0 16px 48px; margin-top: -52px; }
+  h1 { margin: 0 0 4px; font-size: 30px; line-height: 1.2; }
+  h2 { margin: 0; font-size: 20px; }
+  h2:focus { outline: none; }
+  p { margin: 0; }
+  .muted { color: var(--muted); }
+  section { padding: 28px; background: #fff; border-radius: 12px; box-shadow: 0 6px 24px rgb(20 38 43 / .1); }
+  .modes { display: inline-flex; gap: 4px; margin-bottom: 24px; padding: 4px; background: #e6eded; border-radius: 10px; }
+  .modes button { border-color: transparent; background: transparent; color: var(--muted); }
+  .modes button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgb(20 38 43 / .2); }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .wide { grid-column: 1 / -1; }
+  label { display: block; font-weight: 600; font-size: 14px; }
+  input { display: block; width: 100%; margin-top: 6px; padding: 10px 12px; font: inherit; font-size: 16px; font-weight: 400;
+          color: inherit; border: 1px solid #a9b8ba; border-radius: 8px; background: #fff; }
+  .drop { position: relative; display: grid; place-items: center; min-height: 150px; padding: 20px; text-align: center;
+          border: 2px dashed #8fb5b1; border-radius: 12px; background: var(--soft); }
+  .drop:hover, .drop.over { border-color: var(--accent); background: #d9ebe8; }
+  .drop:focus-within { outline: 3px solid #7cc4bc; outline-offset: 2px; }
+  .drop input { position: absolute; inset: 0; height: 100%; margin: 0; padding: 0; opacity: 0; cursor: pointer; }
+  .drop strong { display: block; font-size: 17px; }
+  .drop span { font-weight: 400; color: var(--muted); overflow-wrap: anywhere; }
+  button, .button { padding: 10px 18px; font: inherit; font-weight: 600; border-radius: 8px; cursor: pointer;
+          border: 1px solid #a9b8ba; background: #fff; color: var(--ink); text-decoration: none; }
+  button:hover, .button:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.primary:hover { background: var(--accent-dark); }
+  button:disabled { opacity: .55; cursor: wait; }
+  :focus-visible { outline: 3px solid #7cc4bc; outline-offset: 2px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .bar h2 { flex: 1; white-space: nowrap; }
+  #status:not(:empty) { margin-top: 20px; padding: 12px 14px; border-radius: 8px; background: var(--soft); color: var(--ink); }
+  #status.error:not(:empty) { background: #fbe4e1; color: #8c1d18; }
+  .summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; }
+  .summary div { padding: 12px 16px; border-radius: 10px; }
+  .summary strong { display: block; font-size: 26px; line-height: 1.2; }
+  .scroll { overflow-x: auto; margin-top: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { font-size: 13px; color: var(--muted); }
+  th, td { padding: 12px 8px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  tbody tr:last-child td { border-bottom: 0; }
+  td.reason { min-width: 280px; }
+  .amount { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tag { display: inline-block; padding: 2px 9px; border-radius: 6px; font-weight: 600; font-size: 13px; white-space: nowrap; }
+  .APPROVED { background: #d9f0e0; color: #14532b; }
+  .REJECTED { background: #fbe0dd; color: #8c1d18; }
+  .MANUAL_REVIEW { background: #fdecc2; color: #664300; }
+  @media (max-width: 640px) {
+    form { grid-template-columns: 1fr; }
+    section { padding: 18px; }
+    .bar h2 { flex-basis: 100%; }
+    .summary div { padding: 10px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Expense check</h1>
+    <p>Upload invoices or receipts to get the category, amount and decision.</p>
+  </div>
+</header>
+<main>
+  <div id="upload">
+    <section>
+      <div class="modes" role="group" aria-label="Mode">
+        <button id="mode-test" aria-pressed="true">Test data</button>
+        <button id="mode-new" aria-pressed="false">New claim</button>
+      </div>
+      <form id="form-test">
+        <p class="wide muted">Choose one or more PDFs from the documents folder.
+          The claim details are taken from claims.csv.</p>
+        <div class="wide"><div class="drop">
+          <input type="file" name="documents" accept="application/pdf,.pdf" multiple required aria-label="PDF documents">
+          <div><strong>Drop one or more PDFs here</strong><span class="files">or click to choose</span></div>
+        </div></div>
+        <div class="wide"><button class="primary">Check documents</button></div>
+      </form>
+      <form id="form-new" hidden>
+        <p class="wide muted">Any invoice or receipt. Enter what the employee claims; all fields are required.</p>
+        <div class="wide"><div class="drop">
+          <input type="file" name="document" accept="application/pdf,.pdf" required aria-label="PDF document">
+          <div><strong>Drop a PDF here</strong><span class="files">or click to choose</span></div>
+        </div></div>
+        <label>Employee
+          <input name="employee" maxlength="100" required></label>
+        <label>Submitted date
+          <input type="date" name="submitted_date" required></label>
+        <label>Amount (EUR)
+          <input type="number" name="amount_eur" step="0.01" required></label>
+        <label>Description
+          <input name="description" maxlength="500" placeholder="Lunch with client, Omega Ltd" required></label>
+        <div class="wide bar">
+          <button class="primary">Check claim</button>
+          <button type="button" id="previous" hidden>Show previous results</button>
+        </div>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+  </div>
+
+  <section id="results" hidden>
+    <div class="bar">
+      <h2 id="results-title" tabindex="-1">Results</h2>
+      <button class="primary" id="back">Check more files</button>
+      <a class="button" id="download">Download CSV</a>
+      <button id="clear">Clear results</button>
+    </div>
+    <div class="summary" id="summary"></div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>ID</th><th>Document</th><th>Category</th><th class="amount">Amount (EUR)</th>
+          <th>Decision</th><th>Reasoning</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let mode = "test";
+let previous = [];
+
+function setStatus(text, isError = false) {
+  $("status").textContent = text;
+  $("status").className = isError ? "error" : "muted";
+}
+
+function setMode(next) {
+  mode = next;
+  for (const name of ["test", "new"]) {
+    $("mode-" + name).setAttribute("aria-pressed", name === mode);
+    $("form-" + name).hidden = name !== mode;
+  }
+  setStatus("");
+}
+
+function setBusy(busy) {
+  document.querySelectorAll("#upload button").forEach(button => button.disabled = busy);
+}
+
+function showUpload() {
+  $("results").hidden = true;
+  $("upload").hidden = false;
+  $("previous").hidden = previous.length === 0;
+  setStatus("");
+}
+
+function showResults(claims) {
+  const rows = claims.map(claim => {
+    const row = document.createElement("tr");
+    const cell = (text, className = "") => {
+      const td = row.insertCell();
+      td.textContent = text;
+      td.className = className;
+      return td;
+    };
+    cell(claim.id);
+    cell(claim.document);
+    cell(claim.category);
+    cell(claim.amount_eur, "amount");
+    const tag = document.createElement("span");
+    tag.className = "tag " + claim.decision;
+    tag.textContent = claim.decision.replace("_", " ");
+    cell("").append(tag);
+    cell(claim.reasoning, "reason");
+    return row;
+  });
+  $("rows").replaceChildren(...rows);
+  $("summary").replaceChildren(...["APPROVED", "MANUAL_REVIEW", "REJECTED"].map(decision => {
+    const tile = document.createElement("div");
+    tile.className = decision;
+    const count = document.createElement("strong");
+    count.textContent = claims.filter(claim => claim.decision === decision).length;
+    tile.append(count, { APPROVED: "Approved", MANUAL_REVIEW: "Manual review", REJECTED: "Rejected" }[decision]);
+    return tile;
+  }));
+  $("results-title").textContent = `Results (${claims.length})`;
+  $("download").href = mode === "test" ? "/api/test/results.csv" : "/api/results.csv";
+  $("clear").hidden = mode === "test";
+  $("upload").hidden = true;
+  $("results").hidden = false;
+  $("results-title").focus();
+}
+
+async function request(url, options) {
+  let response;
+  try {
+    response = await fetch(url, options);
+  } catch {
+    throw new Error("The server cannot be reached.");
+  }
+  if (response.ok) return response;
+  const body = await response.json().catch(() => null);
+  const detail = body && body.detail;
+  throw new Error(typeof detail === "string" ? detail
+    : response.status === 413 ? "The files are too large."
+    : response.status === 422 ? "Check the form: a field is missing or not valid."
+    : "The server is not available. Check the backend container.");
+}
+
+async function checkTestDocuments(form) {
+  const response = await request("/api/test/check", { method: "POST", body: new FormData(form) });
+  const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+  let buffer = "";
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) throw new Error("The connection was lost before the check finished.");
+    buffer += value;
+    const lines = buffer.split("\n");
+    buffer = lines.pop();
+    for (const line of lines) {
+      const message = JSON.parse(line);
+      if (message.error) throw new Error(message.error);
+      if (message.results) return message.results;
+      setStatus(`Reading document ${message.position} of ${message.total}: ${message.document}`);
+    }
+  }
+}
+
+async function checkNewClaim(form) {
+  setStatus("Reading the document, this usually takes a few seconds…");
+  const response = await request("/api/claims", { method: "POST", body: new FormData(form) });
+  previous = await response.json();
+  return previous;
+}
+
+function handleSubmit(form, check) {
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    setStatus("Uploading…");
+    setBusy(true);
+    try {
+      showResults(await check(form));
+      form.reset();
+      setStatus("");
+    } catch (error) {
+      setStatus(error.message, true);
+    }
+    setBusy(false);
+  });
+}
+
+document.querySelectorAll(".drop").forEach(drop => {
+  const input = drop.querySelector("input");
+  const files = drop.querySelector(".files");
+  const update = () => {
+    const names = [...input.files].map(file => file.name);
+    files.textContent = names.length === 0 ? "or click to choose"
+      : names.length <= 3 ? names.join(", ")
+      : `${names.length} files selected`;
+  };
+  input.addEventListener("change", update);
+  input.form.addEventListener("reset", () => setTimeout(update));
+  input.addEventListener("dragenter", () => drop.classList.add("over"));
+  for (const name of ["dragleave", "drop"]) input.addEventListener(name, () => drop.classList.remove("over"));
+});
+
+handleSubmit($("form-test"), checkTestDocuments);
+handleSubmit($("form-new"), checkNewClaim);
+$("mode-test").addEventListener("click", () => setMode("test"));
+$("mode-new").addEventListener("click", () => setMode("new"));
+$("back").addEventListener("click", showUpload);
+$("previous").addEventListener("click", () => showResults(previous));
+$("clear").addEventListener("click", async () => {
+  if (!confirm("Delete all results of new claims?")) return;
+  try {
+    await request("/api/claims", { method: "DELETE" });
+    previous = [];
+    showUpload();
+  } catch (error) {
+    alert(error.message);
+  }
+});
+
+request("/api/claims").then(response => response.json()).then(claims => {
+  previous = claims;
+  $("previous").hidden = claims.length === 0;
+}).catch(error => setStatus(error.message, true));
+</script>
+</body>
+</html>

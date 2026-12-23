@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"Rejected because the document contains alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,"Equipment, software and services cost 480.00 EUR, over the 200.00 EUR limit; check that the purchase was needed and authorised."
+3,accommodation,110.00,APPROVED,Nikola stayed 1 night at Hotel Centar Lux in Belgrade for a conference. The amount matches the claim and is within policy.
+4,meal,60.00,APPROVED,Lunch with client Omega Ltd at Terasa Restaurant. The amount matches the claim and is within policy.
+5,services,150.00,APPROVED,Rented a conference room at Sunce Hotel for a client presentation. The amount matches the claim and is within policy.
+6,meal,25.00,APPROVED,"Jelena bought lunch consisting of vegetable pasta, Greek salad, and lemonade during the workday. The amount matches the claim and is within policy."
+7,software,80.00,APPROVED,Project management software license bought from Travel Tech d.o.o. The amount matches the claim and is within policy.
+8,meal,18.00,MANUAL_REVIEW,"The same document (Kod Lale Restaurant, 33311/2026) is also attached to claim 23. Check which claim is valid and make sure it is paid only once."
+9,meal,95.00,REJECTED,"Rejected because the meal cost 95.00 EUR, over the 80.00 EUR limit for a client meal."
+10,equipment,90.00,REJECTED,"Rejected because the document contains personal items (Video game, sports simulation), which is not reimbursed."
+11,services,60.00,MANUAL_REVIEW,"The business purpose is not clear from the description ""misc"" and the document; ask the employee what was bought and why."
+12,equipment,200.00,APPROVED,Keyboard and mouse purchased for office work. The amount matches the claim and is within policy.
+13,transport,10.00,REJECTED,Rejected because the claimed amount of 30.00 EUR does not match the document total of 10.00 EUR.
+14,software,49.00,APPROVED,Purchased a single-seat icon pack license for UI design. The amount matches the claim and is within policy.
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note for -20.00 EUR. Check that the original expense was reimbursed and that the refund is deducted from it.
+16,accommodation,115.00,APPROVED,One night accommodation in Vienna for a trade fair. The amount matches the claim and is within policy.
+17,accommodation,140.00,APPROVED,Hotel stay with dinner and parking for a business trip to Belgrade. The amount matches the claim and is within policy.
+18,equipment,450.00,MANUAL_REVIEW,"Equipment, software and services cost 450.00 EUR, over the 200.00 EUR limit; check that the purchase was needed and authorised."
+19,meal,24.80,APPROVED,Lunch with a client at The Brew Café consisting of pasta and water. The amount matches the claim and is within policy.
+20,transport,14.00,APPROVED,Taxi ride from Futoski put 87 to Narodnog fronta 12 for a business meeting. The amount matches the claim and is within policy.
+21,services,40.00,MANUAL_REVIEW,"The same document (Print Studio Plus, 32782/2026) is also attached to claim 25. Check which claim is valid and make sure it is paid only once."
+22,accommodation,300.00,REJECTED,"Rejected because the accommodation cost 150.00 EUR per night, over the 120.00 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,"The same document (Kod Lale Restaurant, 33311/2026) is also attached to claim 8. Check which claim is valid and make sure it is paid only once."
+24,transport,9.00,APPROVED,Airport bus ticket from the airport to the city centre in Budapest for business travel. The amount matches the claim and is within policy.
+25,services,40.00,MANUAL_REVIEW,"The same document (Print Studio Plus, 32782/2026) is also attached to claim 21. Check which claim is valid and make sure it is paid only once."
+26,services,150.00,APPROVED,Online course and a software architecture book purchased for professional development. The amount matches the claim and is within policy.
+27,services,100.00,APPROVED,Paid 100.00 EUR for contract translation from Serbian to English. The amount matches the claim and is within policy.
+28,meal,40.00,REJECTED,"Rejected because the meal cost 40.00 EUR, over the 30.00 EUR limit for a meal."
+29,other,45.00,MANUAL_REVIEW,"The business purpose is not clear from the description ""Expenses"" and the document; ask the employee what was bought and why."
+30,equipment,530.00,MANUAL_REVIEW,"Equipment, software and services cost 530.00 EUR, over the 200.00 EUR limit; check that the purchase was needed and authorised."
+31,services,35.00,APPROVED,Day pass at a coworking space in Ljubljana for a workday. The amount matches the claim and is within policy.
+32,transport,12.00,APPROVED,Bus ticket from Novi Sad to Belgrade purchased for a client meeting. The amount matches the claim and is within policy.
+33,transport,12.00,MANUAL_REVIEW,"The taxi ride was at 03:10, an unusual time for business; check with the employee what the ride was for."
+34,equipment,150.00,APPROVED,Sara purchased a 24-inch Full HD monitor for work. The amount matches the claim and is within policy.
+35,software,-12.00,MANUAL_REVIEW,This is a credit note for -12.00 EUR. Check that the original expense was reimbursed and that the refund is deducted from it.
+36,services,120.00,APPROVED,Workshop room rental for a team workshop. The amount matches the claim and is within policy.
+37,transport,59.90,APPROVED,Train ticket from Berlin to Hamburg for a client visit. The amount matches the claim and is within policy.
+38,software,12.00,APPROVED,Monthly software subscription for a note-taking tool. The amount matches the claim and is within policy.
+39,transport,30.00,APPROVED,Teodora purchased a monthly city transport pass for December 2026. The amount matches the claim and is within policy.
+40,meal,6.00,APPROVED,Bought breakfast items at Zlatni Klas Bakery during a business trip. The amount matches the claim and is within policy.
