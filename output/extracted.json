@@ -29,7 +29,7 @@
     "client_name": "Beta Ltd",
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Lunch with client at Hmelj Pub consisting of beer and brandy."
+    "summary": "Petar bought draft beer and plum brandy at Hmelj Pub for a lunch with client Beta Ltd."
   },
   "2": {
     "vendor": "DevTools GmbH",
@@ -54,7 +54,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Annual software license for a development tool."
+    "summary": "An annual software license was purchased from DevTools GmbH for development tool usage."
   },
   "3": {
     "vendor": "Hotel Centar Lux",
@@ -79,7 +79,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Nikola stayed 1 night at Hotel Centar Lux in Belgrade for a conference."
+    "summary": "Nikola stayed 1 night at Hotel Centar Lux for a conference in Belgrade."
   },
   "4": {
     "vendor": "Terasa Restaurant",
@@ -118,7 +118,7 @@
     "client_name": "Omega Ltd",
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Lunch with client Omega Ltd at Terasa Restaurant."
+    "summary": "Lunch with client Omega Ltd at Terasa Restaurant including sea bass, salad, and water."
   },
   "5": {
     "vendor": "Sunce Hotel",
@@ -182,7 +182,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Jelena bought lunch consisting of vegetable pasta, Greek salad, and lemonade during the workday."
+    "summary": "Lunch during the workday at Mala Kuhinja Bistro."
   },
   "7": {
     "vendor": "Travel Tech d.o.o.",
@@ -207,7 +207,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Project management software license bought from Travel Tech d.o.o."
+    "summary": "Project management software license for 12 months purchased from Travel Tech."
   },
   "8": {
     "vendor": "Kod Lale Restaurant",
@@ -246,7 +246,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Lunch purchased at Kod Lale Restaurant during the workday."
+    "summary": "Lunch consisting of chicken soup, a burger patty, and apple juice at Kod Lale Restaurant during the workday."
   },
   "9": {
     "vendor": "Dunavska Terasa Restaurant",
@@ -285,7 +285,7 @@
     "client_name": "Delta Ltd",
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Lunch with client Delta Ltd consisting of beef steak, chocolate souffle, and water at Dunavska Terasa Restaurant."
+    "summary": "Lunch with client Delta Ltd containing beef steak, chocolate souffle, and water."
   },
   "10": {
     "vendor": "Gaming World d.o.o.",
@@ -317,7 +317,7 @@
     "client_name": null,
     "purpose_is_clear": false,
     "claim_matches_document": false,
-    "summary": "Ana bought a wireless game controller and a video game under the claim description of headset for online meetings."
+    "summary": "Ana bought a wireless game controller and a video game, but the claim describes a headset for online meetings."
   },
   "11": {
     "vendor": "Plus Agency",
@@ -342,7 +342,7 @@
     "client_name": null,
     "purpose_is_clear": false,
     "claim_matches_document": false,
-    "summary": "Milica bought services as agreed from Plus Agency."
+    "summary": "Milica submitted an invoice from Plus Agency for services as agreed."
   },
   "12": {
     "vendor": "Office Market d.o.o.",
@@ -374,7 +374,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Keyboard and mouse purchased for office work."
+    "summary": "Keyboard and mouse purchased for office use."
   },
   "13": {
     "vendor": "AutoLinija Sever d.o.o.",
@@ -424,7 +424,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Purchased a single-seat icon pack license for UI design."
+    "summary": "Bought an icon pack license for UI design work."
   },
   "15": {
     "vendor": "TechShop d.o.o.",
@@ -474,7 +474,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "One night accommodation in Vienna for a trade fair."
+    "summary": "Accommodation at Hotel Alpenblick in Vienna for a trade fair."
   },
   "17": {
     "vendor": "Hotel Centar Lux",
@@ -508,12 +508,12 @@
       }
     ],
     "nights": 1,
-    "transport_type": "none",
+    "transport_type": "other",
     "is_client_meal": false,
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Hotel stay with dinner and parking for a business trip to Belgrade."
+    "summary": "One night accommodation, dinner, and parking at Hotel Centar Lux for a business trip to Belgrade."
   },
   "18": {
     "vendor": "TechShop d.o.o.",
@@ -538,7 +538,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Bought a 14-inch laptop with 16 GB RAM and 512 GB SSD for work."
+    "summary": "Sara bought a 14-inch laptop for work."
   },
   "19": {
     "vendor": "The Brew Café",
@@ -570,7 +570,7 @@
     "client_name": "Muller GmbH",
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Lunch with a client at The Brew Café consisting of pasta and water."
+    "summary": "Lunch with client Muller GmbH containing pasta and water at The Brew Café."
   },
   "20": {
     "vendor": "Taxi Brzi d.o.o.",
@@ -620,7 +620,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Business card printing for work purposes."
+    "summary": "Business card printing was purchased for business use."
   },
   "22": {
     "vendor": "Canal View Hotel",
@@ -652,7 +652,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Two nights of hotel accommodation purchased for a client meeting in Amsterdam."
+    "summary": "Two nights of hotel accommodation for a client meeting in Amsterdam."
   },
   "23": {
     "vendor": "Kod Lale Restaurant",
@@ -716,7 +716,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Airport bus ticket from the airport to the city centre in Budapest for business travel."
+    "summary": "Airport bus ticket from Budapest airport to the city centre for business travel."
   },
   "25": {
     "vendor": "Print Studio Plus",
@@ -741,7 +741,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Business card printing for professional use."
+    "summary": "Milica bought business card printing for business purposes."
   },
   "26": {
     "vendor": "EduPoint d.o.o.",
@@ -773,7 +773,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Online course and a software architecture book purchased for professional development."
+    "summary": "Online cloud architecture course and a software architecture book purchased for professional development."
   },
   "27": {
     "vendor": "Rec Translation Agency",
@@ -798,7 +798,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Paid 100.00 EUR for contract translation from Serbian to English."
+    "summary": "Paid 100.00 EUR to Rec Translation Agency for contract translation services."
   },
   "28": {
     "vendor": "Stari Grad Restaurant",
@@ -837,7 +837,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Dinner on a business trip bought at Stari Grad Restaurant."
+    "summary": "Dinner on a business trip at Stari Grad Restaurant."
   },
   "29": {
     "vendor": "Mix Store",
@@ -869,7 +869,7 @@
     "client_name": null,
     "purpose_is_clear": false,
     "claim_matches_document": false,
-    "summary": "Miscellaneous items purchased at Mix Store."
+    "summary": "Miscellaneous items purchased from Mix Store."
   },
   "30": {
     "vendor": "TechShop d.o.o.",
@@ -908,7 +908,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Laptop, software license, and setup purchased for a new colleague."
+    "summary": "Laptop, office suite license, and installation purchased for a new colleague."
   },
   "31": {
     "vendor": "Coworking Hub Ljubljana d.o.o.",
@@ -933,7 +933,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Day pass at a coworking space in Ljubljana for a workday."
+    "summary": "Coworking space day pass for a workday in Ljubljana."
   },
   "32": {
     "vendor": "AutoLinija Sever d.o.o.",
@@ -1033,7 +1033,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Received a refund for the CloudNote Pro plan for December 2026."
+    "summary": "Received a refund for the CloudNote Pro plan subscription."
   },
   "36": {
     "vendor": "Voznja Car Dealership Ltd",
@@ -1083,7 +1083,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Train ticket from Berlin to Hamburg for a client visit."
+    "summary": "Teodora bought a train ticket from Berlin to Hamburg for a client visit."
   },
   "38": {
     "vendor": "CloudNote Ltd",
@@ -1108,7 +1108,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Monthly software subscription for a note-taking tool."
+    "summary": "Monthly software subscription for CloudNote Pro plan."
   },
   "39": {
     "vendor": "GSP Linija d.o.o.",
@@ -1133,7 +1133,7 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Teodora purchased a monthly city transport pass for December 2026."
+    "summary": "Monthly public transport pass purchased for December 2026."
   },
   "40": {
     "vendor": "Zlatni Klas Bakery",
@@ -1165,6 +1165,6 @@
     "client_name": null,
     "purpose_is_clear": true,
     "claim_matches_document": true,
-    "summary": "Bought breakfast items at Zlatni Klas Bakery during a business trip."
+    "summary": "Bought breakfast pastries and yogurt at Zlatni Klas Bakery for a business trip."
   }
 }
